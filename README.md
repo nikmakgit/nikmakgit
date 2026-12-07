@@ -6,7 +6,7 @@ manufacturing technologies, data engineering, and AI.
 ## About Me
 
 - 🏭 Manufacturing Systems & MES
-- 🔗 SAP ME/MII and SAP PP integration
+- 🔗 SAP ME/MII/DM and SAP PP,QM and PM integration
 - ☁️ Azure data engineering
 - ❄️ Snowflake
 - 🐍 Python & SQL
